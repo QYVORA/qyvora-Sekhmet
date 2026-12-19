@@ -4,7 +4,6 @@ go 1.26.5
 
 require (
 	github.com/QYVORA/qyvora-script v0.1.0
-	github.com/QYVORA/qyvora-tui v0.11.0
 	github.com/chzyer/readline v1.5.1
 	github.com/fatih/color v1.19.0
 	github.com/muesli/termenv v0.16.0

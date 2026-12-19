@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/sekhmet.png" alt="SEKHMET" width="240">
+</p>
+
 # SEKHMET
 
 **High-performance, baseline-aware, feedback-driven fuzzing & vulnerability discovery**
